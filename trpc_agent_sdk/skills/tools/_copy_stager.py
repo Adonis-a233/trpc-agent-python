@@ -85,3 +85,11 @@ class CopySkillStager(Stager):
         result = await super().stage_skill(request)
 
         return _normalize_skill_stage_result(result)
+
+
+class LinkCopySkillStager(CopySkillStager):
+    """Default stager: copies the skill directory into ``skills/<name>`` and links the shared workspace dirs."""
+
+    def __init__(self) -> None:
+        super().__init__()
+        self._stage_mode = "link"

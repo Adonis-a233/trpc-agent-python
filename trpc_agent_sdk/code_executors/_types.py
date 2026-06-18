@@ -184,6 +184,9 @@ class WorkspaceStageOptions(BaseModel):
     allow_mount: bool = False
     """ whether to allow mount"""
 
+    mode: str = ""
+    """ staging mode hint, e.g. 'copy' or 'link'. Empty means runtime default."""
+
 
 class WorkspaceCapabilities(BaseModel):
     """

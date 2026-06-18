@@ -6,6 +6,7 @@
 from ._common import CreateWorkspaceNameCallback
 from ._common import default_create_ws_name_callback
 from ._copy_stager import CopySkillStager
+from ._copy_stager import LinkCopySkillStager
 from ._save_artifact import SaveArtifactTool
 from ._skill_exec import SkillExecTool
 from ._skill_list import skill_list
@@ -24,6 +25,7 @@ __all__ = [
     "CreateWorkspaceNameCallback",
     "default_create_ws_name_callback",
     "CopySkillStager",
+    "LinkCopySkillStager",
     "SaveArtifactTool",
     "SkillExecTool",
     "skill_list",
